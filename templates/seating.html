@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Seating Arrangement | Smart Seating Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="seating-container">
+    <h2>Examination Seating Arrangement</h2>
+
+    {% for classroom, students in seating.items() %}
+        <h3>{{ classroom }}</h3>
+
+        <table>
+            <tr>
+                <th>Seat No</th>
+                <th>Roll No</th>
+                <th>Name</th>
+                <th>Branch</th>
+                <th>Year</th>
+            </tr>
+
+            {% for student in students %}
+            <tr>
+                <td>{{ student.bench_no }}</td>
+                <td>{{ student.roll_no }}</td>
+                <td>{{ student.name }}</td>
+                <td>{{ student.branch }}</td>
+                <td>{{ student.year }}</td>
+            </tr>
+
+            {% endfor %}
+        </table>
+
+        <br>
+    {% endfor %}
+
+    <a href="/upload">⬅ Back to Upload</a>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exam Configuration</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="exam-container">
+    <h2>Exam Configuration</h2>
+
+    <form method="POST">
+
+        <label>Total Students Writing Exam</label>
+        <input type="number" name="total_students" placeholder="Enter total students" required>
+
+        <label>Number of Classrooms</label>
+        <input type="number" name="classrooms" placeholder="Enter number of classrooms" required>
+
+        <label>Capacity per Classroom (Benches)</label>
+        <input type="number" name="capacity" placeholder="Enter benches per classroom" required>
+
+        <button type="submit">Proceed to Upload</button>
+    </form>
+</div>
+
+</body>
+</html>

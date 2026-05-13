@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Upload Student Data | Smart Seating Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="upload-container">
+    <h2>Upload Student Data</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <label>Select Student Excel File (.xlsx)</label>
+        <input type="file" name="file" accept=".xlsx" required>
+
+        <button type="submit">Upload File</button>
+    </form>
+
+    <br>
+    <a href="/generate">Generate Seating Arrangement</a>
+</div>
+
+</body>
+</html>
